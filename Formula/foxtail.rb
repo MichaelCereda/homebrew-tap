@@ -1,8 +1,8 @@
 class Foxtail < Formula
   desc "Connect to several Tailscale tailnets at the same time on macOS"
   homepage "https://github.com/MichaelCereda/foxtail"
-  url "https://github.com/MichaelCereda/foxtail/releases/download/v0.1.9/foxtail-0.1.9.tar.gz"
-  sha256 "7ed49fe987e67c3b51b02d58e99c40538088d0095b8218782714134d7ede77f4"
+  url "https://github.com/MichaelCereda/foxtail/releases/download/v0.1.10/foxtail-0.1.10.tar.gz"
+  sha256 "42a760659cd8f561294e39385fd20c8c68baa7139ac13cf081b51ed1f16487c9"
   license "MIT"
   head "https://github.com/MichaelCereda/foxtail.git", branch: "main"
 
